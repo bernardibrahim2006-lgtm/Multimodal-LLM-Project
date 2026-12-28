@@ -1,0 +1,6 @@
+google-genai
+pandas
+Pillow
+moviepy
+requests
+
