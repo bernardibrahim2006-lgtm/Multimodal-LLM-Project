@@ -3,3 +3,10 @@ __pycache__/
 .env
 .venv/
 venv/
+
+# Test and temporary scripts
+audio_analysis_test.py
+check_videos.py
+download_test.py
+download_video_test.py
+extract_audio_test.py
