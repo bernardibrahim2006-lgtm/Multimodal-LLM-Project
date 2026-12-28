@@ -1,0 +1,591 @@
+﻿post_id,source,text,sentiment,entities
+4.02E+18,caption,"Chicken Wings🤤
+#BeitAlRayes #Chicken #Wings #Delivery #Akkar",Positive,"[{""text"": ""BeitAlRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+4.02E+18,comment,😍😍,Positive,[]
+4.02E+18,comment,🔥🔥🔥,Neutral,[]
+4.02E+18,comment,🔥🔥🔥👏,Neutral,[]
+3.90E+18,caption,"أطيب لحمة بعجين عالحطب! 
+
+#beitalrayes #akkar #northlebanon #reels #lebanon",Positive,"[{""text"": ""Beit Al Rayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.90E+18,comment,احلى مامو 🤍,Positive,"[{""text"": ""مامو"", ""type"": ""PERSON""}]"
+3.90E+18,comment,😍😍😍,Positive,[]
+3.90E+18,comment,حبيبتي,Positive,[]
+3.90E+18,comment,😍😍❤️❤️❤️,Positive,[]
+3.90E+18,comment,😍😍👏❤️,Positive,[]
+4.01E+18,caption,"Sushi Push-Pop🥭🍓
+#Beitalrayes #Akkar #Delivery #Sushi #pushpop",Positive,"[{""text"": ""Beitalrayes"", ""type"": ""LOCATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+4.01E+18,comment,🔥🔥🔥,Neutral,[]
+3.89E+18,caption,"If the kids approve it… you know it’s good 😌🍣
+
+#beitalrayes #reels #akkar #north #sushi",Positive,"[{""text"": ""beitalrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""north"", ""type"": ""LOCATION""}]"
+3.89E+18,comment,Yo2borne el mezwi2 bel akel 🥰,Positive,[]
+3.89E+18,comment,🥹🥹❤️❤️❤️,Positive,[]
+3.89E+18,comment,❤️🔥,Positive,[]
+3.89E+18,comment,❤️❤️❤️❤️❤️,Positive,[]
+3.89E+18,comment,😍😍😍😍😍😍,Positive,[]
+3.86E+18,caption,"Happy mother’s day 🌷
+
+#beitelrayes #north #lebanon #akkar #instareels",Positive,"[{""text"": ""north"", ""type"": ""LOCATION""}, {""text"": ""lebanon"", ""type"": ""LOCATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.86E+18,comment,❤️,Positive,[]
+3.86E+18,comment,🔥❤️❤️❤️,Positive,[]
+3.86E+18,comment,😍😍,Positive,[]
+3.86E+18,comment,❤️❤️,Positive,[]
+3.86E+18,comment,الله يعطيك الصحة وينعاد عليك ❤️❤️❤️,Positive,[]
+3.91E+18,caption,"بيت الرّيس، بيت الكرم! 
+
+#beitalrayes #reels #northlebanon #lebanon #explore",Positive,"[{""text"": ""northlebanon"", ""type"": ""LOCATION""}, {""text"": ""lebanon"", ""type"": ""LOCATION""}]"
+3.91E+18,comment,😍😍😍,Positive,[]
+3.91E+18,comment,.,Neutral,[]
+3.91E+18,comment,😍😍,Positive,[]
+3.91E+18,comment,اكل بيت الرئيس حلال❤️😍,Positive,[]
+3.89E+18,caption,"بين زمان و هلّق…🫣
+
+#beitalrayes #reels #akkar #northlebanon #explore",Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.89E+18,comment,يطول بعمرك ياسيده ❤️,Positive,[]
+3.89E+18,comment,الله يطول بعمرك سيدة ❤️❤️,Positive,[]
+3.89E+18,comment,❤️❤️❤️❤️ smayte,Positive,[]
+3.89E+18,comment,ست البيت هلا بيوصلها كل شي جاهز ومنو عاجبها🫣😳😂,Neutral,[]
+3.89E+18,comment,❤️❤️❤️❤️❤️❤️,Positive,[]
+3.89E+18,comment,❤️❤️❤️,Positive,[]
+3.89E+18,comment,احلا ست بيت تيتا سيدة 😍❤️❤️❤️,Positive,[]
+3.89E+18,comment,متشوفيهم  زمان كانو يموتون مرضانين وهلكانين,Negative,[]
+4.02E+18,caption,"Free Delivery on your Next Order 😍
+#BeitAlRayes #Delivery #Akkar #Story #Order",Positive,"[{""text"": ""BeitAlRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+4.02E+18,comment,👏👏🔥,Positive,[]
+4.02E+18,caption,"You just found your new favorite Shrimp platter. 🍤🔥
+#BeitAlRayes #Shrimps #Seafood #Delivery #Akkar",Positive,"[{""text"": ""BeitAlRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+4.02E+18,comment,🔥🔥😍😍,Positive,[]
+4.02E+18,comment,😍😍😍,Positive,[]
+4.02E+18,comment,🔥🔥🔥,Positive,[]
+4.02E+18,comment,😮🔥🔥👏,Neutral,[]
+3.91E+18,caption,"ناولني ICE CREAM 🍦😍
+
+#beitalrayes #reels #akkar #northlebanon #explore",Positive,"[{""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.91E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.87E+18,caption,"اسرار ما علمتك ياهن ستّك 👌🏽
+
+#beitelrayes #reels #akkar #explore #northlebanon",Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.87E+18,comment,❤️❤️,Positive,[]
+3.87E+18,comment,الله يحفظك ياستي,Positive,[]
+3.87E+18,comment,"الله يطول بعمرك،نصائح مهمه",Positive,[]
+3.87E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.87E+18,comment,😍😍,Positive,[]
+3.87E+18,comment,👏👏👏👏👏👏❤️❤️❤️❤️❤️❤️,Positive,[]
+3.87E+18,comment,سلم تمك كتير حلوين نصائحك ❤️,Positive,[]
+3.87E+18,comment,❤️❤️👏,Positive,[]
+3.87E+18,comment,شكراً 👏,Positive,[]
+3.87E+18,comment,البصل مو منيح بالبراد بصير سام,Negative,[]
+3.91E+18,caption,"اطيب بابا غنّوج ببيت الرّيس 🙌🏽
+
+#beitalrayes #akkar #instareels #northlebanon #explore",Positive,"[{""text"": ""بيت الرّيس"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.91E+18,comment,ع,Neutral,[]
+3.91E+18,comment,❤️❤️❤️,Positive,[]
+3.91E+18,comment,❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️,Positive,[]
+3.91E+18,comment,تسلم الأيادي يارب ❤️❤️,Positive,[]
+3.91E+18,comment,❤️❤️❤️❤️❤️❤️❤️,Positive,[]
+3.91E+18,comment,😍😍,Positive,[]
+3.91E+18,comment,مش متبل هاد؟,Neutral,[]
+3.91E+18,comment,❤️❤️,Positive,[]
+3.90E+18,caption,"بسّ ببيت الرّيس بتلاقي طلبك 💃🏼🍱
+
+#beitelrayes #akkar #instareels #explore #sushi",Positive,"[{""text"": ""beitelrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.90E+18,comment,❤️❤️❤️❤️❤️,Positive,[]
+3.88E+18,caption,"🙌🏽👌🏽
+
+#beitalrayes #akkar #reels #instareels #explore",Neutral,"[{""text"": ""beitalrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.88E+18,comment,[user] بك صبح وبك مسي😂,Positive,"[{""text"": ""omar_soulayman10"", ""type"": ""PERSON""}]"
+3.88E+18,comment,😍😍😍😍😍,Positive,[]
+3.88E+18,comment,🔝🔝,Neutral,[]
+3.88E+18,caption,"😅
+
+#reels #akkar #beitalrayes #instareels #northlebanon",Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""beitalrayes"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.88E+18,comment,😂😂😂😂,Neutral,[]
+3.88E+18,comment,😂😂😂,Neutral,[]
+3.88E+18,comment,😂😂,Neutral,[]
+3.88E+18,comment,😂😂😂😂😂😂😂,Neutral,[]
+3.88E+18,comment,😂😂😂😂😂😂😂😂😂😂,Neutral,[]
+3.88E+18,comment,يا عمري 😍,Positive,[]
+3.86E+18,caption,"اكل الصيامي بغذي و بشبّع ببيت الرّيس 🙌🏽
+
+#beitalrayes #akkar #reels #northlebanon",Positive,"[{""text"": ""بيت الرّيس"", ""type"": ""ORGANIZATION""}, {""text"": ""beitalrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.86E+18,comment,[user],Neutral,"[{""text"": ""omar_soulayman10"", ""type"": ""PERSON""}]"
+3.86E+18,comment,😍😍👏🏼,Positive,[]
+3.86E+18,comment,😍😍😍,Positive,[]
+3.86E+18,caption,"Teta Sayde’s kind of unboxing 🔥
+
+#beitalrayes #akkar #reels #instareels #northlebanon",Positive,"[{""text"": ""Teta Sayde"", ""type"": ""PERSON""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.86E+18,comment,كان عندها دكان بمدرستي لما كنت صغيرة 😭🥹🥹🥹,Positive,[]
+3.86E+18,comment,"الله يعينك ، حجية 👍",Neutral,[]
+3.87E+18,caption,"We bring the food, you bring the guests 🙌🏽
+
+#beitalrayes #akkar #reels #instareels #explore",Positive,"[{""text"": ""beitalrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.87E+18,comment,[user],Neutral,"[{""text"": ""omar_soulayman10"", ""type"": ""PERSON""}]"
+3.89E+18,caption,"إذا كنتوا محل تيتا سيدة… شو بتختاروا؟
+
+#beitalrayes #reels #akkar #northlebanon #lebanesefood",Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.89E+18,comment,❤️❤️❤️❤️❤️❤️,Positive,[]
+3.89E+18,comment,0❤️❤️❤️❤️,Positive,[]
+3.89E+18,comment,❤️❤️❤️❤️❤️❤️ مزوقة ياخالتي 😍😍,Positive,[]
+3.89E+18,comment,❤️🌹🌹🌹🌹👍👍👍👍💐💐💐,Positive,[]
+3.86E+18,caption,"لأن العيد فرحة بتكبر بضحكة الأطفال ✨
+ ! بـ بيت الريّس العيد هالسنة غير
+
+#beitalrayes #akkar #reels #explore #northlebanon",Positive,"[{""text"": ""بيت الريّس"", ""type"": ""LOCATION""}, {""text"": ""beitalrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.85E+18,caption,"STAY TUNED!! 
+
+#beitelrayes #akkar #explore #northlebanon #north",Neutral,"[{""text"": ""beitelrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.85E+18,comment,Ahla cofee shopp bel allammm,Positive,[]
+3.85E+18,caption,"Meet our most ordered roll at Beit El Rayes 🍣
+
+#beitalrayes #reels #instareels #explore #northlebanon",Positive,"[{""text"": ""Beit El Rayes"", ""type"": ""ORGANIZATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.85E+18,comment,👍👍❤️❤️❤️❤️👍👍,Positive,[]
+3.85E+18,comment,Atyab suchi w atyab akell😍 #1❤️,Positive,[]
+3.86E+18,caption,"Because your feedback matters! 
+
+#beitelrayes #explore #instareels #akkar #northlebanon",Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.86E+18,comment,😍😍😍,Positive,[]
+3.86E+18,comment,❤️❤️🔥,Positive,[]
+3.86E+18,comment,👏👏👏,Positive,[]
+3.86E+18,comment,🔥🔥,Positive,[]
+3.87E+18,caption,"أطيب كبة ببيت الريّس
+
+#beitelrayes #akkar #instareels #explore #northlebanon",Positive,"[{""text"": ""بيت الريّس"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.87E+18,comment,❤️,Neutral,[]
+3.87E+18,comment,😍😍😍😍,Positive,[]
+3.87E+18,comment,😍😍😍,Positive,[]
+3.87E+18,comment,🔥🔥,Neutral,[]
+3.89E+18,caption,"Help us name this burrito 🌯👇
+Most liked comment wins 🔥
+
+#beitalrayes #reels #northlebanon #explore #lebanon",Neutral,"[{""text"": ""Beit Al Rayes"", ""type"": ""ORGANIZATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.89E+18,comment,"Ebnil rayes’s borito 
+Or 
+The Sushi-Rito",Neutral,"[{""text"": ""Ebnil rayes"", ""type"": ""PERSON""}]"
+3.89E+18,comment,Sandwiches souchi borito😂🔥❤️,Positive,[]
+3.89E+18,comment,Aywaaa .samirrr,Neutral,"[{""text"": ""samirrr"", ""type"": ""PERSON""}]"
+3.89E+18,comment,🔥🔥🔥,Neutral,[]
+3.89E+18,comment,Burrito,Neutral,[]
+3.89E+18,comment,🔥🔥,Neutral,[]
+3.89E+18,comment,😍😍😍😍,Positive,[]
+3.89E+18,comment,منسميها ...سوشي الارز,Neutral,[]
+3.89E+18,comment,Burayes,Neutral,"[{""text"": ""Burayes"", ""type"": ""LOCATION""}]"
+3.89E+18,comment,😍,Positive,[]
+3.89E+18,comment,Number one beit rayyes😍🔥,Positive,"[{""text"": ""beit rayyes"", ""type"": ""ORGANIZATION""}]"
+3.89E+18,comment,Umami royale,Neutral,[]
+3.84E+18,caption,"Approved by chat gpt✅
+
+#beitelrayis #north #lebanon #akkar #explore #reels",Neutral,"[{""text"": ""chat gpt"", ""type"": ""ORGANIZATION""}, {""text"": ""lebanon"", ""type"": ""LOCATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.84E+18,comment,🔥🔥🔥,Neutral,[]
+3.84E+18,comment,🔥🔥,Positive,[]
+3.84E+18,comment,😍😍😍,Positive,[]
+3.84E+18,comment,🙌🏽🙌🏽,Positive,[]
+3.83E+18,caption,"اصلو لبناني١٠٠%
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Neutral,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}, {""text"": ""north"", ""type"": ""LOCATION""}]"
+3.83E+18,comment,وكيف بيستوي معكن الحمّص ؟ الطّريقة لو سمحتوا,Neutral,[]
+3.83E+18,comment,👍❤❤🧿⚘⚘🇹🇷,Positive,[]
+3.83E+18,comment,😍😍😍😍,Positive,[]
+3.82E+18,caption,"كيفكن مع عصر التكنولوجيا ؟😅
+
+#beitelrayes #north #lebanon #restaurant #trend",Neutral,"[{""text"": ""beitelrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""north"", ""type"": ""LOCATION""}, {""text"": ""lebanon"", ""type"": ""LOCATION""}]"
+3.82E+18,comment,🔥🔥,Neutral,[]
+3.82E+18,comment,😂😂,Neutral,[]
+3.82E+18,comment,😂😂😂,Neutral,[]
+3.82E+18,comment,Reina the AI😂🔥,Positive,"[{""text"": ""Reina"", ""type"": ""PERSON""}]"
+3.82E+18,comment,😂😂😂😂😂,Neutral,[]
+3.83E+18,caption,"😅😅
+
+#beitelrayes #akkar #trend #viral #northlebanon",Neutral,"[{""text"": ""beitelrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.83E+18,comment,😂😂😂,Neutral,[]
+3.83E+18,comment,😍😍😍,Positive,[]
+3.83E+18,comment,🔥🔥,Neutral,[]
+3.88E+18,caption,"Because coffee should be more than a routine… it should feel like a moment worth celebrating.
+
+#beitalrayes #reels #akkar #explore #northlebanon",Positive,"[{""text"": ""beitalrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.88E+18,comment,😍😍😍,Positive,[]
+3.88E+18,comment,Good luck 🤞🏻,Positive,[]
+3.83E+18,caption,"Lent Weekend Set Menu for 25$ Only! 
+Book now 76 136 155 
+
+#beitelrayes #lentmenu #north #lebanon #food",Positive,"[{""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.83E+18,comment,🔥🔥,Neutral,[]
+3.83E+18,comment,😍😍😍,Positive,[]
+3.83E+18,caption,"😅
+
+#BeitElRayes #North #reels #explore #lebanesefood",Neutral,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""North"", ""type"": ""LOCATION""}]"
+3.85E+18,caption,"بيت الرّيس بضل بيتكم 🇱🇧❤️
+
+#beitelrayes #north #akkar #reels #lebanon",Positive,"[{""text"": ""بيت الرّيس"", ""type"": ""ORGANIZATION""}, {""text"": ""🇱🇧"", ""type"": ""LOCATION""}, {""text"": ""north"", ""type"": ""LOCATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""lebanon"", ""type"": ""LOCATION""}]"
+3.85E+18,comment,👏👏👏👏,Neutral,[]
+3.85E+18,comment,🇱🇧🇱🇧❤️,Positive,[]
+3.85E+18,comment,🔥🔥🔥,Neutral,[]
+3.83E+18,caption,"This valentine’s celebrate love with our Sushi Offer at Beit El Rayes❤️🍣
+
+#beitalrayes #akkar #explore #northlebanon #valentine",Positive,"[{""text"": ""Beit El Rayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.83E+18,comment,😍😍🔥,Positive,[]
+3.83E+18,comment,🔥🔥,Neutral,[]
+3.83E+18,comment,😍😍😍,Positive,[]
+3.89E+18,caption,"⁨شغل مرتب – خامة ممتازة – تنفيذ سريع🔥😍
+📞 للحجز والاستفسار: 76/124795 
+‪‪[user]
+كوستيمات #طباعة_تياب #مطاعم #لبنان#foryou⁩⁩",Positive,"[{""text"": ""omar_el_halaby"", ""type"": ""PERSON""}, {""text"": ""لبنان"", ""type"": ""LOCATION""}]"
+3.89E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.89E+18,comment,🔥🔥,Neutral,[]
+3.89E+18,comment,😍😍😍,Positive,[]
+3.89E+18,comment,🔥🔥🔥,Neutral,[]
+3.89E+18,comment,🔥🔥🔥5atirrre,Positive,[]
+3.89E+18,comment,😍❤️❤️,Positive,[]
+3.89E+18,comment,🔥🔥🔥🔥🔥🔥,Positive,[]
+3.89E+18,comment,❤️❤️❤️❤️❤️,Positive,[]
+3.89E+18,comment,❤️❤️❤️,Positive,[]
+3.84E+18,comment,😂😂😂😂,Neutral,[]
+3.80E+18,caption,"This is your sign to order pizza! 🍕
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Positive,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.80E+18,comment,🔥🔥,Neutral,[]
+3.80E+18,comment,😍😍,Positive,[]
+3.80E+18,comment,😍😍😍😍,Positive,[]
+3.80E+18,caption,"😅😅..
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Neutral,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}, {""text"": ""north"", ""type"": ""LOCATION""}]"
+3.80E+18,comment,😂😂😂😂😂😂,Neutral,[]
+3.80E+18,comment,😂😂,Neutral,[]
+3.80E+18,comment,😂😂😂😂😂,Neutral,[]
+3.80E+18,comment,تحت التهديد 😂😂😂😂,Neutral,[]
+3.80E+18,comment,😂😂😂,Neutral,[]
+3.80E+18,comment,🖤🖤🖤,Neutral,[]
+3.81E+18,caption,"Crafted to be enjoyed as it is.
+
+#beitalrayes #akkar #northlebanon #trend #lebanon",Positive,"[{""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}, {""text"": ""lebanon"", ""type"": ""LOCATION""}]"
+3.81E+18,comment,🙌🙌,Neutral,[]
+3.80E+18,caption,"Where birthdays turn into memories and every event feels special 🎂✨ Book your celebration with us!
+
+#BeitElRayes #akkar #lebanesefood #northlebanon",Positive,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.79E+18,caption,"بيت الرّيس.. كل شي موجود
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Positive,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.79E+18,comment,وين بصير أيا منطقة,Neutral,[]
+3.79E+18,comment,😍😍😍😍,Positive,[]
+3.79E+18,comment,احلى  عالم  مدام  سيدة 😂❤️منورة,Positive,[]
+3.79E+18,comment,فدوة للتيتة❤️,Positive,[]
+3.79E+18,comment,❤️❤️,Positive,[]
+3.79E+18,comment,😍😍😍,Positive,[]
+3.79E+18,comment,😍😍🤤,Positive,[]
+3.81E+18,caption,"Cookies taste test for the New Gala Coffee Shop. 
+Coming soon🔥
+
+#beitalrayes #coffeeshop #akkar #north #lebanon",Positive,"[{""text"": ""New Gala Coffee Shop"", ""type"": ""ORGANIZATION""}, {""text"": ""beitalrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""north"", ""type"": ""LOCATION""}, {""text"": ""lebanon"", ""type"": ""LOCATION""}]"
+3.81E+18,comment,🔥🔥,Neutral,[]
+3.81E+18,comment,😍😍😍😍,Positive,[]
+3.81E+18,comment,🔥🔥🔥,Neutral,[]
+3.81E+18,comment,🔥🔥🔥🔥🔥🔥,Neutral,[]
+3.81E+18,comment,😍😍😍,Positive,[]
+3.81E+18,comment,Can’t wait 😍😍😍😍,Positive,[]
+3.82E+18,caption,"🫣
+
+#beitelrayes #trend #lebanesefood #akkar #northlebanon",Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.82E+18,comment,😂😍😍😍,Positive,[]
+3.82E+18,comment,😍😍,Positive,[]
+3.82E+18,comment,😂😍😍,Positive,[]
+3.82E+18,comment,Lal ameni 3njd mne2ishon taybin,Positive,[]
+3.82E+18,comment,🔥🔥,Neutral,[]
+3.80E+18,caption,"Merry Christmas from Beit El Rayes Family! 🎄
+Wishing you a joyful Christmas and a new year filled with success, health & happiness ❤️
+
+#BeitElRayes #Christmas #north #lebaneserestaurant",Positive,"[{""text"": ""Beit El Rayes Family"", ""type"": ""ORGANIZATION""}, {""text"": ""north"", ""type"": ""LOCATION""}]"
+3.82E+18,caption,"Your Saturday just got tastier, See you Tonight! 🍣🔥
+Join us at Beit El Rayes for a sushi offer you don’t want to miss.
+
+#beitelrayes #northlebanon #lebaneserestaurant #akkar #lebanon",Positive,"[{""text"": ""Beit El Rayes"", ""type"": ""ORGANIZATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.82E+18,comment,Ai?,Neutral,[]
+3.82E+18,comment,🔥🔥,Neutral,[]
+3.82E+18,comment,😍😍😍😍😍,Positive,[]
+3.81E+18,caption,"SOON 🔥
+
+#BeitAlRayes #North #Akkar #Lebanon #CoffeeShop #restaurant",Positive,"[{""text"": ""BeitAlRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""North"", ""type"": ""LOCATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.81E+18,comment,😍😍😍,Positive,[]
+3.81E+18,comment,🔥🔥🔥,Neutral,[]
+3.79E+18,caption,"‎قالوا المطاعم غالية… قلنالهم تعوا شوفو بيت الرّيس
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Neutral,"[{""text"": ""بيت الرّيس"", ""type"": ""ORGANIZATION""}, {""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.79E+18,caption,"😅😅
+
+#BeitAlRayes #Akkar #Lebanon #North #Restaurant",Neutral,"[{""text"": ""BeitAlRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}, {""text"": ""North"", ""type"": ""LOCATION""}]"
+3.79E+18,comment,😂,Neutral,[]
+3.79E+18,comment,😂😍,Neutral,[]
+3.79E+18,comment,😂😂😂,Neutral,[]
+3.79E+18,comment,😂😂😂😂👏🔥,Neutral,[]
+3.78E+18,caption,"😂😂
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Neutral,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.78E+18,comment,😂😂😂😂😂,Neutral,[]
+3.78E+18,comment,ازنى اعلان شفتو فحياتي😂,Negative,[]
+3.78E+18,comment,😂,Neutral,[]
+3.78E+18,comment,😂😂,Neutral,[]
+3.78E+18,comment,😂😍,Positive,[]
+3.76E+18,caption,#beitalrayes #akkar #eclaire #sweet #tetta #northlebanon #reels #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,Yummyyyyyy❤️❤️❤️,Positive,[]
+3.76E+18,comment,بس بس جربت اعمل اكلير الله لا يفرجيكم منا طعمة وريحة,Negative,[]
+3.79E+18,caption,"😂😂..
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north⁩",Neutral,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.78E+18,caption,"قهوتك غير عند بيت الرّيس.. ☕️ 
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Positive,"[{""text"": ""بيت الرّيس"", ""type"": ""ORGANIZATION""}, {""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.78E+18,comment,هاد كبتشونو وليس كافي لتي,Neutral,[]
+3.78E+18,comment,😂😂😂😂😂,Neutral,[]
+3.78E+18,comment,ممكن المكنة خيي❤️,Positive,[]
+3.78E+18,comment,Ana kent khabet l fenjen ma ili alb chrbto😂😂😂 [user],Positive,"[{""text"": ""Mouhamad Dannawi"", ""type"": ""PERSON""}]"
+3.78E+18,comment,Laa sar lezm njarebbb😮😂😂😂,Positive,[]
+3.78E+18,comment,زبطت حالك ؟؟كيف يعني مثلا كنت حطيت ميك اب يعني 🤣🤣🤣,Neutral,[]
+3.78E+18,comment,المطعم ما حبيتو بضلو ساعه ليجيبولكم الاكل,Negative,[]
+3.78E+18,comment,...,Neutral,[]
+3.78E+18,comment,Good job 😍😍,Positive,[]
+3.78E+18,comment,Hahahaha cute,Positive,[]
+3.78E+18,comment,Yayyy,Positive,[]
+3.78E+18,comment,كنت ضبطت حالك؟ ترى حطها ع القهوة مو ع هويتك😐,Neutral,[]
+3.79E+18,caption,"و هيدي كل قصتنا..
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north #reels #instareels",Neutral,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.79E+18,comment,😍😍,Positive,[]
+3.79E+18,comment,كان اسمه قصر القشطة صح ولا غلطان 😢,Neutral,[]
+3.79E+18,comment,🖤🖤🖤,Neutral,[]
+3.79E+18,comment,❤️❤️❤️❤️❤️❤️👍👍👍👍❤️❤️🤍🤍🤍🤍,Positive,[]
+3.79E+18,comment,😍😍😍,Positive,[]
+3.79E+18,comment,Ma3i fi sowar mn sntin♥️,Positive,[]
+3.79E+18,comment,😍😍😍😍😍,Positive,[]
+3.79E+18,comment,🔥🔥❤️,Positive,[]
+3.79E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.79E+18,comment,😍😍😍😍,Positive,[]
+3.78E+18,caption,"Akkar, get ready! 🚀
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Positive,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.78E+18,comment,الله يخليك بصحتك يا ست سيدة 🙏🥰,Positive,[]
+3.78E+18,comment,"الله لايوفق العدو، حرام تستغلوا الختيارة وتخلوها تشتغل، لازمها تقاعد",Negative,[]
+3.78E+18,comment,🔥🔥🔥,Neutral,[]
+3.78E+18,comment,🔥🔥🔥🔥🔥,Neutral,[]
+3.78E+18,caption,"بيت الرّيس..بيت الكل
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Positive,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.78E+18,comment,🤍🤍,Neutral,[]
+3.78E+18,comment,😍,Positive,[]
+3.78E+18,comment,فرجونا صور لتيتا هيي وصبيه🫠🥰,Positive,[]
+3.78E+18,comment,😍😍,Positive,[]
+3.78E+18,comment,😍😍😍😍😍😍😍,Positive,[]
+3.78E+18,comment,❤️❤️❤️,Positive,[]
+3.77E+18,caption,#beitalrayes #akkar #coffeeshop #lebaneserestaurant #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.77E+18,comment,يعطيكي الف عافية,Positive,[]
+3.77E+18,comment,😘😘❤️❤️❤️❤️💚💚💚🤍🤍🤍😘😘😘,Positive,[]
+3.77E+18,comment,😍😍😍😍😍,Positive,[]
+3.77E+18,comment,ما في اهضم من هيك يطول عمرك يا رب 🙏🏻🙏🏻🙏🏻,Positive,[]
+3.77E+18,caption,#beitalrayes #akkar #lebaneserestaurant #lebanesefood #internationalfood #northlebanon #reels #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.77E+18,comment,👍👍👍💚💚💚💚💚👍👍👌👌👌,Positive,[]
+3.77E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.78E+18,caption,"من اوّل مرّة!! 😅
+
+#BeitElRayes #Akkar #CoffeeShop #Lebanon #north",Positive,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}]"
+3.78E+18,comment,😂❤️👏,Positive,[]
+3.78E+18,comment,😂😂😂❤️❤️,Positive,[]
+3.78E+18,comment,❤️❤️❤️,Positive,[]
+3.78E+18,comment,🤣🤣,Neutral,[]
+3.78E+18,caption,"😅
+
+#BeitElRayes #Akkar #Lebanon #North",Neutral,"[{""text"": ""BeitElRayes"", ""type"": ""ORGANIZATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""Lebanon"", ""type"": ""LOCATION""}, {""text"": ""North"", ""type"": ""LOCATION""}]"
+3.78E+18,comment,😂😂😂,Neutral,[]
+3.78E+18,comment,❤️❤️❤️,Positive,[]
+3.75E+18,caption,#beitalrayes #akkar #challange #الشعب_الصيني_ماله_حل😂😂 #lebaneserestaurant #reels #instareels,Neutral,[]
+3.75E+18,comment,Mahdoumeh😍,Positive,[]
+3.76E+18,caption,#beitalrayes #akkar #lebaneserestaurant #lebanesefood #explore #northlebanon #reels #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,kent saydi t3mlna taboule wsalade de fruit bi maderst Miniara baado la hala2 atyab chi akaltooo bhayetiiii mn ta7et idaya❤️❤️❤️,Positive,"[{""text"": ""Miniara"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,العين حولك شو ست بيت ❤💜💚💙💛,Positive,[]
+3.76E+18,comment,❤️❤️,Positive,[]
+3.76E+18,comment,كتير طيب وشغل مرتب ونظيف ❤️👏,Positive,[]
+3.76E+18,caption,#beitalrayes #akkar #winer #foodie #reels #instareels,Neutral,"[{""text"": ""beitalrayes"", ""type"": ""ORGANIZATION""}, {""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,😍😍,Positive,[]
+3.76E+18,comment,🇱🇧🤝🇱🇧,Neutral,[]
+3.76E+18,comment,😍,Positive,[]
+3.76E+18,caption,#beitalrayes #akkar #lebaneserestaurant #oliveoil #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,❤️❤️,Positive,[]
+3.76E+18,comment,🙏🏻🌹👑,Neutral,[]
+3.75E+18,caption,#beitalrayes #akkar #tetta #chawarma #chicken #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,❤️❤️❤️❤️❤️❤️❤️,Positive,[]
+3.75E+18,comment,[user],Neutral,"[{""text"": ""saad17757"", ""type"": ""PERSON""}]"
+3.75E+18,comment,هاي شاورمة بيها حبتين 😂,Neutral,[]
+3.76E+18,caption,#beitalrayes #akkar #delivery #lebaneserestaurant #lebanesefood #pizza #pizzalovers🍕❤️❤️ #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,[user] 😢😢,Negative,"[{""text"": ""omar_soulayman10"", ""type"": ""PERSON""}]"
+3.75E+18,caption,#beitalrayes #akkar #lebaneserestaurant #salmon#sushi #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,Ana badde🥺🥺,Neutral,[]
+3.75E+18,comment,😍,Positive,[]
+3.75E+18,comment,[user] mawattne hal.mara😂😂😂,Neutral,"[{""text"": ""omar_soulayman10"", ""type"": ""PERSON""}]"
+3.76E+18,caption,#beitalrayes #akkar #drinks #shakeshake #brownies #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,❤️❤️💚💚💚🤍🤍👌👌👌👌👌,Positive,[]
+3.76E+18,comment,❤️❤️,Positive,[]
+3.76E+18,comment,😍😍Chou mahdoumi 🙌😍😍😍Allah y5alilkon yehaaa,Positive,[]
+3.76E+18,comment,😍😍😍,Positive,[]
+3.75E+18,caption,#beitalrayes #akkar #sushi #sushilover #reels #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,❤️,Neutral,[]
+3.75E+18,comment,👏👏👏👏,Neutral,[]
+3.75E+18,comment,❤️❤️❤️❤️❤️,Positive,[]
+3.76E+18,caption,#beitalrayes #akkar #tetta #information #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,❤️❤️❤️,Positive,[]
+3.76E+18,comment,😍😍,Positive,[]
+3.76E+18,comment,❤️,Positive,[]
+3.76E+18,comment,😍😍😍😍😍,Positive,[]
+3.76E+18,comment,ياناس اكل لبنان صحي كثير وشهي,Positive,"[{""text"": ""لبنان"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,وك بعد الأكل اللبناني مافي شوفوا تقنية عمل الاكل بتكفي وحدها 🇱🇧🇱🇧❤,Positive,"[{""text"": ""اللبناني"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,قصص مايلزق عالمعكرونه اللي فيها زيت,Neutral,[]
+3.76E+18,comment,صوت الست  اللبنانية صاحبة مطعم الوادي في برمان مار اشعييا 😍😍😍😍,Positive,"[{""text"": ""مطعم الوادي"", ""type"": ""ORGANIZATION""}, {""text"": ""برمان مار اشعييا"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,الله يعطيها الصحة وطولة العمر ❤️❤️❤️,Positive,[]
+3.76E+18,comment,👏👏👏,Neutral,[]
+3.76E+18,comment,"جايه ع لبنان. علشان خاطرها 🥰
+فين مكانها",Positive,"[{""text"": ""لبنان"", ""type"": ""LOCATION""}]"
+3.76E+18,caption,#beitalrayes #akkar #day #with #tetta #restaurant #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.76E+18,comment,Alahhh ytawll b3mrk❤️❤️,Positive,[]
+3.76E+18,comment,👍👍❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,😂😂😂 Da5il Hal hakyet el 7elwine ❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,عيني روحك شو مهضومة ❤️❤️❤️❤️ الله يطول بعمرك,Positive,[]
+3.75E+18,caption,#beitalrayes #lebaneserestaurant #potato #chicken #recipe #reels #akkar #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,احلى تيتا يسلموا,Positive,[]
+3.75E+18,comment,🔥❤️❤️❤️❤️🙌🙌👏👏,Positive,[]
+3.75E+18,caption,#beitalrayes #sushi #sushilovers #akkar #northlebanon #reels #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,عسوله هالشيف ❤️,Positive,[]
+3.75E+18,comment,😍😍😍👏👏👏,Positive,[]
+3.75E+18,comment,⁨انتي بركة هالمحل ❤️⁩,Positive,[]
+3.75E+18,comment,❤️❤️❤️🌹🌹🌹🌹👍👍👍,Positive,[]
+3.75E+18,comment,[user],Neutral,"[{""text"": ""omar_soulayman10"", ""type"": ""PERSON""}]"
+3.75E+18,comment,ما في اهضم منا الله يطول بعمرة ❤️,Positive,[]
+3.76E+18,caption,#beitalrayes #akkar #lebaneserestaurant #lebanesefood #explore #internationalfood #ورق_عنب #reels #instareels,Neutral,[]
+3.76E+18,comment,يعطيكي الف عافيه,Positive,[]
+3.76E+18,comment,تسلم ايدك هيك اصولها 👏,Positive,[]
+3.76E+18,comment,❤️❤️❤️👍👍👍,Positive,[]
+3.76E+18,comment,دبس الرمان,Neutral,[]
+3.75E+18,caption,#beitalrayes #akkar #decorating #northlebanon #lebanesefood #lebaneserestaurant #reels #instareels,Neutral,"[{""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.74E+18,caption,#beitalrayes #akkar #tetta#icecreamlover #reels #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+3.74E+18,comment,🔥🔥🔥🔥🔥🙌🙌🙌,Positive,[]
+3.74E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,🇱🇧🤍🫰,Neutral,[]
+3.74E+18,comment,❤️❤️❤️,Positive,[]
+3.74E+18,comment,عنجد أطيب بوظا واستقبال كتير حلو وكتير مرتب ونظيف,Positive,[]
+3.74E+18,caption,#beitalrayes #akkar #lebaneserestaurant #lebanesefood #explore #northlebanon #reels #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.74E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,🤍🫰🫰,Positive,[]
+3.74E+18,comment,ياست الكل  يسلم هال الايدين وتعيشي,Positive,[]
+3.74E+18,comment,"وحيات عيونك يا تيتة نازل علبنان بعد ٢٠ يوم 
+اول مطعم ح اكل عنده هو مطعمك ❤️❤️",Positive,"[{""text"": ""البنان"", ""type"": ""LOCATION""}]"
+3.75E+18,caption,#beitalrayes #akkar #lebaneserestaurant #bbq #lebanesefood #explore #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,😍😍😍😍😍😍😍😍😍,Positive,[]
+3.75E+18,comment,سجوووء,Neutral,[]
+3.75E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.75E+18,comment,❤️❤️,Positive,[]
+3.75E+18,comment,بتقدموا عرقات طيبة,Positive,[]
+3.75E+18,comment,😍😍,Positive,[]
+3.75E+18,comment,👏👏👏❤️❤️,Positive,[]
+3.75E+18,comment,😍😍😍😍😍,Positive,[]
+3.75E+18,comment,[user] 😂😂,Neutral,"[{""text"": ""omar_soulayman10"", ""type"": ""PERSON""}]"
+3.75E+18,comment,😂😂❤️,Positive,[]
+3.75E+18,comment,👏,Neutral,[]
+3.75E+18,comment,Lel 2asaf ma be2der 😢,Negative,[]
+3.75E+18,caption,#beitalrayes #akkar #lebaneserestaurant #kids #parents #food #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,❤️❤️❤️,Positive,[]
+3.75E+18,comment,😍😍😍😍,Positive,[]
+3.73E+18,caption,#beitalrayes #chickenmushroom #fetuccine #lebaneserestaurant #internationalfood #reels #instareels,Neutral,[]
+3.73E+18,comment,صحة يامحمود,Positive,"[{""text"": ""محمود"", ""type"": ""PERSON""}]"
+3.74E+18,caption,#beitalrayes #akkar #fresh#lebaneserestaurant #lebanesefood #internationalfood #northlebanon #reels #instareels,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}, {""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.74E+18,comment,ماشالله تجنن,Positive,[]
+3.74E+18,comment,عسل 😂😂😂❤️,Positive,[]
+3.74E+18,caption,#beitalrayes #information #teta#نصائح #lebaneserestaurant #akkar #reels #instareels #reelsinstagram,Neutral,"[{""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+3.74E+18,comment,❤️❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,ما ألذها,Positive,[]
+3.74E+18,comment,ملعقه عدس مطحونه تشيل الزفره,Neutral,[]
+3.74E+18,comment,❤️❤️❤️❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,سؤال للمعدلين هون هه بدي طريقة طيبة لمناقيش بصل.كمان شغلة بس افرم بصل مع فليفلة حمرة حلوة وشوي حر بيطلع لونهن بيجنن بس طعمتهن مرة ليش 😢,Negative,[]
+3.74E+18,comment,👏👏,Positive,[]
+3.74E+18,comment,جدتي بختصار,Neutral,[]
+3.74E+18,comment,عيوووونهآ ❤️,Positive,[]
+3.74E+18,comment,تجنن,Positive,[]
+3.74E+18,comment,😍😍,Positive,[]
+3.74E+18,comment,زين اللحم شلون بلا ملح,Negative,[]
+3.74E+18,comment,سبحان الله نتعلم منكم الكثير يا كبارنا معلومات أعرفها مذ وأنا صغيرة تعلمتها من الكبيرات ❤️,Positive,[]
+3.74E+18,caption,#beitalrayes #akkar #lebanesefood #ورق_عنب #teta #kitchen #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.74E+18,comment,👏👏👏👏👏❤️❤️❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,يالله اكلها يشهي,Positive,[]
+3.74E+18,comment,😍😍😍😍😍😍,Positive,[]
+3.74E+18,comment,الله يعطيك الصحة ❤️,Positive,[]
+3.74E+18,comment,❤️❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,ساعدوه الله يحفظكم,Positive,[]
+3.74E+18,comment,الله يسلم ايدها من نار جهنم /والله يدخله جنات الفردوس الاعلى والديه ان كانوا اموات وإن كانوا احياء الله يطول بعمرهم❤️❤️❤️❤️❤️❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,اللهم اطل بعمرها واعطها الصحه والعافيه وطوله العمر تبارك الله وتبارك الرحمن عليه,Positive,[]
+3.74E+18,comment,❤️❤️❤️,Positive,[]
+3.74E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.74E+18,comment,يعطيك ألف عافية❤️❤️🌹🌹🌹🌹,Positive,[]
+3.74E+18,comment,❤️❤️❤️❤️❤️❤️😍😍😍,Positive,[]
+3.74E+18,caption,#beitalrayes #fresh #lebaneserestaurant #akkar #meat #chicken #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.74E+18,comment,والله مبين كلو طازه  اشي مرتب  وبفتح النفس ❤️🔥👏👏,Positive,[]
+3.74E+18,comment,🇱🇧♥️🫰,Positive,[]
+3.74E+18,comment,ماشاء هذا اللحم الطازج مو المستورد المزفر,Positive,[]
+3.74E+18,comment,👏👏👏👏👏👏,Neutral,[]
+3.73E+18,caption,#beitalrayes #akkar #renovation #lebaneserestaurant #lebanesefood #internationalfood #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.73E+18,comment,تعو افتتحوه بشكاغو 😍,Positive,"[{""text"": ""شكاغو"", ""type"": ""LOCATION""}]"
+3.73E+18,comment,الله يعطيك العافيه ساعده,Positive,[]
+3.75E+18,comment,اي لكن بلدي,Neutral,[]
+3.75E+18,comment,من وين من لبنان هل حجي,Neutral,"[{""text"": ""لبنان"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,Yasalllm,Neutral,[]
+3.75E+18,comment,👏👏👏👏👏❤️,Positive,[]
+3.75E+18,comment,😍😍😍,Positive,[]
+3.75E+18,comment,Mmm que rico,Positive,[]
+3.75E+18,comment,الله يحميكي يا تاتا,Positive,[]
+3.75E+18,comment,هست بتحكي عرسالي الله يحفظها❤️😂,Positive,[]
+3.75E+18,comment,❤️❤️,Positive,[]
+3.75E+18,comment,😮😮😮 بس خلتي لاتسويلو شي بس خلتي لا يسويلك شي بدك ترجعي عشرين سنه لينكك,Neutral,[]
+3.75E+18,comment,😂❤️❤️❤️❤️,Positive,[]
+3.75E+18,comment,لهجتها قصة لحالها😂❤️,Positive,[]
+3.75E+18,caption,#beitalrayes #akkar #حزورة#lebaneserestaurant #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,يعمل,Neutral,[]
+3.75E+18,comment,يعمل 😂😂,Neutral,[]
+3.75E+18,comment,حرف و 😂👏,Neutral,[]
+3.75E+18,comment,كلمة  يعمل,Neutral,[]
+3.75E+18,comment,كلمه,Neutral,[]
+3.75E+18,comment,"⁨في ""كلمه "" هيا الي مافيها حرف الراء⁩",Neutral,[]
+3.75E+18,comment,يعمل مافيها ر,Neutral,[]
+3.73E+18,caption,#beitalrayes #feedback #people #lebanesefood #lebaneserestaurant #reels #instareels,Neutral,[]
+3.73E+18,comment,♥️🩷💜❤️💙🩵🧡💛,Positive,[]
+3.74E+18,caption,#beitalrayes #liu #aut#balamand #aakar #lebanese #students #university #coffeshop #reels #instareels #explore #viral,Neutral,"[{""text"": ""liu"", ""type"": ""ORGANIZATION""}, {""text"": ""aut"", ""type"": ""ORGANIZATION""}, {""text"": ""balamand"", ""type"": ""ORGANIZATION""}]"
+3.74E+18,comment,بدكن موظفين عالكاشيير,Neutral,[]
+3.74E+18,comment,ma fi la lma3ahed,Neutral,[]
+3.73E+18,caption,#beitalrayes #akkar #fajitas #kaake#lebaneserestaurant #reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}]"
+3.72E+18,caption,#beitalrayes #lebaneserestaurant #internationalfood #northlebanon #akkar #reels #instareels,Neutral,"[{""text"": ""North Lebanon"", ""type"": ""LOCATION""}, {""text"": ""Akkar"", ""type"": ""LOCATION""}]"
+3.72E+18,comment,Ana zbounak we tahiye la alkon ana bhebkon ktir,Positive,[]
+3.75E+18,caption,#beitalrayes #akkar #northlebanon #lebaneserestaurant #tetta#reels #instareels,Neutral,"[{""text"": ""akkar"", ""type"": ""LOCATION""}, {""text"": ""northlebanon"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,يبرنيييييييي حكيك,Positive,[]
+3.75E+18,comment,يعني سيدة تشتغل من حاجة,Neutral,[]
+3.75E+18,comment,👏👏👏👏👏,Neutral,[]
+3.75E+18,comment,جمالك وشطارتك يا سيدة,Positive,[]
+3.75E+18,comment,سلام إلى سيدة من جنوب لبنان وصلولا السلام ❤️❤️,Positive,"[{""text"": ""جنوب لبنان"", ""type"": ""LOCATION""}]"
+3.75E+18,comment,👏👏👏😂😂,Positive,[]
+3.75E+18,comment,❤️❤️,Positive,[]
+3.75E+18,comment,❤️❤️❤️❤️,Positive,[]
+3.75E+18,comment,😍😍😍,Positive,[]
+3.75E+18,comment,يا الله شو حلوه وشو لطيفه وشو قريبه ع القلب ❤️❤️❤️❤️❤️,Positive,[]
+3.75E+18,comment,ربنا يعطيك الصحه والعافيه ❤️,Positive,[]
+3.73E+18,caption,#beitalrayes #sushi #sushilovers❤️ #internationalfood #reels #instareels,Neutral,[]
+3.73E+18,comment,👏🔥,Neutral,[]
+3.73E+18,comment,😍😍,Positive,[]
+3.73E+18,comment,🔥🔥,Neutral,[]
+3.72E+18,comment,😍😍😍😍😍😍,Positive,[]
+3.72E+18,comment,😍😍😍😍,Positive,[]
+3.72E+18,comment,العمر كله يا طنط منورة👏👏,Positive,[]
+3.72E+18,comment,❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️,Positive,[]
+3.72E+18,comment,ياروحي❤️,Positive,[]
+3.72E+18,comment,الله يخليكي بصحتك ❤️,Positive,[]
+3.72E+18,comment,دخل هالعيون 🤍,Positive,[]
+3.72E+18,comment,صبيه😍,Positive,[]
+3.72E+18,comment,العمر كله ❤️,Positive,[]
+3.72E+18,comment,Alla y7miki ❤️❤️🔥,Positive,[]
+3.74E+18,caption,#beitalrayes #lebaneserestaurant #منسف #internationalfood #reels #instareels,Neutral,[]
+3.74E+18,comment,⁨عمري ياليت فيني اقضي يوم معاها ❤️🫶⁩,Positive,[]
+3.74E+18,comment,شكلو طيب بشهي 🔥🔥🔥,Positive,[]
+3.74E+18,comment,منسف لبناني هاد مو اردني,Neutral,"[{""text"": ""لبناني"", ""type"": ""LOCATION""}, {""text"": ""اردني"", ""type"": ""LOCATION""}]"
+3.74E+18,comment,تسلم ايدك,Positive,[]
+3.74E+18,comment,يا زينها ويا زين حكياتا .. ربي يحفظها 😍🌹,Positive,[]
+3.72E+18,caption,#beitalrayes #food #lebaneserestaurant #lebanesefood #internationalfood #northlebanon #reels #instareels,Neutral,"[{""text"": ""North Lebanon"", ""type"": ""LOCATION""}]"
+3.72E+18,comment,Chou mahdoume🤗🤗,Positive,[]
